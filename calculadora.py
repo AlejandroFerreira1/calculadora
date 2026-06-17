@@ -5,11 +5,33 @@ resultado = 0
 
 if operacao == "+":
     resultado = primeiro_numero + segundo_numero
+
 elif operacao == "-":
     resultado = primeiro_numero - segundo_numero
+
 elif operacao == "*":
     resultado = primeiro_numero * segundo_numero
+
 elif operacao == "/":
-    resultado = primeiro_numero / segundo_numero
+    if segundo_numero != 0:
+        resultado = primeiro_numero / segundo_numero
+    elif:
+        print("Erro: Divisão por zero não é permitida.")
+        exit()
+
+elif:
+    print("Operação inválida. Por favor, escolha entre +, -, *, /.")
+    exit()
+
+elif operacao == "//":
+    resultado = primeiro_numero // segundo_numero
+
+
+elif operacao == "%":
+    resultado = primeiro_numero % segundo_numero
+
+elif operacao == "**":
+    resultado = primeiro_numero ** segundo_numero
+
 
 print(f"O resultado da operação é: {resultado}")
