@@ -1,7 +1,6 @@
 primeiro_numero = float(input("Digite o primeiro número: "))
 operacao = input("Digite a operação (+, -, *, /): ")
 segundo_numero = float(input("Digite o segundo número: "))
-resultado = 0
 
 if operacao == "+":
     resultado = primeiro_numero + segundo_numero
@@ -15,20 +14,24 @@ elif operacao == "*":
 elif operacao == "/":
     if segundo_numero != 0:
         resultado = primeiro_numero / segundo_numero
-    elif:
+    else:
         print("Erro: Divisão por zero não é permitida.")
         exit()
 
-elif:
-    print("Operação inválida. Por favor, escolha entre +, -, *, /.")
-    exit()
-
 elif operacao == "//":
-    resultado = primeiro_numero // segundo_numero
+    if segundo_numero != 0:
+        resultado = primeiro_numero // segundo_numero
+    else:
+        print("Erro: Divisão por zero não é permitida.")
+        exit()
 
 
 elif operacao == "%":
-    resultado = primeiro_numero % segundo_numero
+    if segundo_numero != 0:
+        resultado = primeiro_numero % segundo_numero
+    else:
+        print("Erro: Divisão por zero não é permitida.")
+        exit()
 
 elif operacao == "**":
     resultado = primeiro_numero ** segundo_numero
